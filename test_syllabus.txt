@@ -1,0 +1,5 @@
+Course: Advanced Data Science 101
+Instructor: Dr. Jane Doe
+Grading Policy: Homework is 40%, Midterm Exam is 30%, and Final Project is 30%.
+Office Hours: Mondays and Wednesdays from 2:00 PM to 4:00 PM in Room 402.
+Late Submission: Late assignments lose 10% grade per day late, up to 3 days maximum.
