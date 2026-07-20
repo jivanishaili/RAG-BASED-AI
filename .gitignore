@@ -1,22 +1,2 @@
-# Python Cache
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Virtual Environment
-venv/
-ENV/
-env/
-
-# IDE files
-.vscode/
-.idea/
-
-# Local databases and secrets
-vector_store.db
-test_vector_store.db
-.env
-
-# Streamlit config
-.streamlit/
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*
